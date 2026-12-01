@@ -1,0 +1,24 @@
+{
+  "name": "Aerolínea",
+  "description": "Reserva de vuelo con disponibilidad de asientos en tiempo real.",
+  "keywords": [
+    "relay",
+    "vuelo",
+    "tiempo-real"
+  ],
+  "website": "https://io.coderic.net/aerolinea/",
+  "repository": "https://github.com/Coderic/aerolinea",
+  "success_url": "/",
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "stack": "heroku-24"
+}
